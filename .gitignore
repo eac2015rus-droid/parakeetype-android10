@@ -40,3 +40,8 @@ google-services.json
 
 # build output
 /app/release
+
+# Model archives and port artifacts are published as release assets, not committed.
+parakeetype_models.zip
+*.jks
+*.keystore
