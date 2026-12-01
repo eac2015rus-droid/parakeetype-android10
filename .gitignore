@@ -45,3 +45,6 @@ google-services.json
 parakeetype_models.zip
 *.jks
 *.keystore
+
+# APK signing artifacts
+*.idsig
