@@ -15,7 +15,7 @@ configure<ApplicationExtension> {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "org.schabi.parakeetype"
+        applicationId = "com.github.parakeetype.a10"
         minSdk = 29
         targetSdk = 37
         versionCode = 140

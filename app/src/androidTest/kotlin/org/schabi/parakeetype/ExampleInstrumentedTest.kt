@@ -17,6 +17,6 @@ class ExampleInstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("org.schabi.parakeetype", appContext.packageName)
+        assertEquals("com.github.parakeetype.a10", appContext.packageName)
     }
 }
