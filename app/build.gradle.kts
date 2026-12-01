@@ -15,7 +15,7 @@ configure<ApplicationExtension> {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.github.parakeetype.a10"
+        applicationId = "com.github.eac2015rus.parakeetype.a10"
         minSdk = 29
         targetSdk = 37
         versionCode = 140
