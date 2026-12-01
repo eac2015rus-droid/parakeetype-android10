@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Neutral background matching ParakeetypeTheme in light mode. The Material You system
+         palette is API 31+, so plain colours are used instead (the same values the static
+         fallback scheme in ui/theme/Theme.kt uses). -->
+    <color name="splash_background">#FFFBFE</color>
+</resources>
